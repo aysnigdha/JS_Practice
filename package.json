@@ -1,0 +1,23 @@
+{
+  "name": "logs",
+  "version": "1.0.0",
+  "description": "Javascript practicing",
+  "homepage": "https://github.com/aysnigdha/JS_Practice#readme",
+  "bugs": {
+    "url": "https://github.com/aysnigdha/JS_Practice/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aysnigdha/JS_Practice.git"
+  },
+  "license": "ISC",
+  "author": "snigdha",
+  "type": "commonjs",
+  "main": "Opr_conditions.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "prompt-sync": "^4.2.0"
+  }
+}
